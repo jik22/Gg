@@ -167,7 +167,7 @@ getgenv().Config = {
   },
   ]]
 
-  ["Auto Send Mail"] = false, -- Automatically sends configured items
+  ["Auto Send Mail"] = true, -- Automatically sends configured items
 
   ["Mail To Send"] = {
     -- Add players here using the example above
