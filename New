@@ -11,13 +11,18 @@ getgenv().Config = {
     ["Auto Use Gear"] = true -- automatically equips/uses bought gear
   },
 
-  ["Auto Expand Garden"] = false, -- expands plot when conditions are met
+  ["Smart Daily Deal"] = {
+    ["Enabled"] = true,
+    ["Fruit Amount"] = 10,
+    ["Fruits"] = {"Carrot"}
+  },
+
+  ["Auto Expand Garden"] = true, -- expands plot when conditions are met
 
   --////////////////////////////////////////////////////
   -- PERFORMANCE / FPS CONTROL
   --////////////////////////////////////////////////////
   ["Optimization"] = {
-    ["Workspace Cleaner"] = true, -- removes unnecessary parts for better performance
     ["Black Screen"] = false, -- disables rendering for performance boost
     ["FPS Cap"] = 60, -- sets max FPS (60 recommended)
     ["Auto Set FPS"] = true, -- auto adjusts FPS cap based on device
@@ -28,11 +33,11 @@ getgenv().Config = {
   -- SECONDARY SYSTEMS (PET / UTILITY / QUALITY OF LIFE)
   --////////////////////////////////////////////////////
   ["Other Features"] = {
-    ["Auto Shovel"] = false, -- removes unwanted plants automatically
-    ["Auto Catch Pet"] = true, -- auto catches new pets spawned in world
+    ["Auto Shovel"] = true, -- removes unwanted plants automatically
+    ["Auto Catch Pet"] = false, -- auto catches new pets spawned in world
     ["Auto Equip Pets"] = true, -- equips best pets automatically
     ["Auto Optimize Pets"] = true, -- optimizes pet stats/loadout
-    ["Auto Upgrade Pet Slots"] = false, -- increases pet capacity automatically
+    ["Auto Upgrade Pet Slots"] = true, -- increases pet capacity automatically
     ["Auto Tutorial"] = true -- skips or completes tutorial steps
   },
 
@@ -62,11 +67,15 @@ getgenv().Config = {
   -- PET SYSTEM (BUY / EQUIP / PRIORITY)
   --////////////////////////////////////////////////////
   ["Buy Pets"] = {
+    ["Monkey"] = 99,
+    ["Bee"] = 99,
     ["BlackDragon"] = 99,
     ["GoldenDragonfly"] = 99,
     ["Unicorn"] = 99,
     ["Raccoon"] = 99,
     ["IceSerpent"] = 99,
+    ["Robin"] = 5,
+    ["Deer"] = 5,
   },
 
   ["Equip Pets"] = {
@@ -100,18 +109,33 @@ getgenv().Config = {
     "Green Bean"
   },
 
+  ["Smart Daily Deals"] = true,
+
   ["Seeds To Plant"] = {
+    ["Carrot"] = 15,
     ["Strawberry"] = 15,
     ["Blueberry"] = 15,
     ["Tulip"] = 15,
     ["Tomato"] = 15,
     ["Apple"] = 15,
     ["Corn"] = 15,
+
+    ["Bamboo"] = 30,
+    ["Mushroom"] = 30,
+    ["Cactus"] = 30,
+    ["Pineapple"] = 30,
+    ["Green Bean"] = 30,
+    ["Banana"] = 30,
+    ["Grape"] = 30,
+    ["Coconut"] = 30,
+    ["Mango"] = 30,
+    ["Dragon Fruit"] = 30,
+    ["Acorn"] = 30,
+    ["Cherry"] = 30,
+    ["Sunflower"] = 30,
   },
 
-  ["Buy Seeds"] = {
-    ["Carrot"] = 9999,
-  }, -- optional whitelist override
+  ["Buy Seeds"] = {}, -- optional whitelist override
 
   --////////////////////////////////////////////////////
   -- GARDEN UPGRADES
@@ -136,38 +160,22 @@ getgenv().Config = {
   },
 
   --////////////////////////////////////////////////////
-  -- SMART DAILY DEAL SYSTEM
-  --////////////////////////////////////////////////////
-
-  ["Smart Daily Deal"] = {
-    ["Enabled"] = true, -- enables automatic Daily Deal handling
-    ["Fruit Amount"] = 10, -- minimum amount of a fruit to keep before donating extras
-    ["Fruits"] = { -- fruits allowed to be used for Daily Deals
-      "Carrot"
-    }
-  },
-  
-  --////////////////////////////////////////////////////
   -- MAIL SYSTEM (ITEM TRANSFER)
   --////////////////////////////////////////////////////
 
   -- Example:
   --[[
-  ["Dyake250"] = {
+  ["your username"] = {
     Note = "gift",
     Items = {
       "Golden Dragonfly",
       "Unicorn",
       "Raccoon",
-      "Rainbow Seed",
-      "Golden Seed",
-      "Super Watering Can",
-      "Super Sprinkler",
     },
   },
   ]]
 
-  ["Auto Send Mail"] = true, -- Automatically sends configured items
+  ["Auto Send Mail"] = false, -- Automatically sends configured items
 
   ["Mail To Send"] = {
     -- Add players here using the example above
